@@ -1,4 +1,4 @@
-module github.com/vladimir/go-bookstore
+module github.com/VladimirGontarenko/go-bookstore
 
 go 1.26.1
 
